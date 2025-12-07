@@ -1,0 +1,8 @@
+{
+  "deno.enable": true,
+  "deno.enablePaths": [
+    "./supabase"
+  ],
+  "deno.lint": true,
+  "deno.path": "C:\\Users\\hp\\.deno\\bin\\deno.exe"
+}
